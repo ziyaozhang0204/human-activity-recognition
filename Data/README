@@ -1,8 +1,14 @@
 This project uses the UCI HAR Dataset, due to file size limination, please download the dataset from the UCI Machine
 Learning Respository.
 
+Official dataset:
+https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones
+
 Requied files include:
 - x_train.txt
 - x_test.txt
 - y_train.txt
 - y_test.txt
+- features.txt
+- subject_id_test.txt
+- subject_id_train.txt
